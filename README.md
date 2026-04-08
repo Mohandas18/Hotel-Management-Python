@@ -19,4 +19,4 @@ python main.py
 
 ## 👤 Author
 
-Your Name
+Mohandas R A
